@@ -29,11 +29,13 @@
 
 - Users
     - level
-    - position
+    - position (latlng)
     - phone_id
+    - primary_letters (string)
+    - secondary_letters (string)
 
 - Letters
-    - position
+    - position (latlng)
     - character
     - created_at
     - user_id
