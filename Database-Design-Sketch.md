@@ -1,8 +1,8 @@
 # Mongo Database Design Sketch
 
 - Questions
--- text
--- end_time (time)
+ - text
+ - end_time (time)
 
 * Proposals
 ** question_id
