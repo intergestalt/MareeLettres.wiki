@@ -56,6 +56,6 @@
 
 #### derived performance targets: 
 * **System must handle 1kb write every 30ms = 33kb per second**
-* System must handle 40kb read every 62ms = 640kb per second
+* **System must handle 40kb read every 62ms = 640kb per second**
 
 see also: Object.bsonsize(db.test.findOne({test:"auto"})); https://stackoverflow.com/questions/22008822/mongo-get-size-of-single-document
