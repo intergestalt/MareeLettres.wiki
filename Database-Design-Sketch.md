@@ -1,5 +1,11 @@
 # Mongo Database Design Sketch
 
+## ideas
+- Try to make it fast from the beginning
+- Save derived values too and update them at write 
+- 
+
+## Model
 - Questions
     - text
     - end_time (time)
