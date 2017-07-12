@@ -43,13 +43,19 @@
 
 ## Load estimation
 
-- Letters
+### Letters
     - max. size: 10,000users * 12hours * 6perhour * 5letters = 3.600.000 -> maybe have 2 models: active_letters?, inactive_letters?
     - max. write frequency: 10,000users * 1changeperminute = 166Hz = every 6 ms!
-    - max. write amount: latlng ~16bytes, id..., character ~2bytes
-    - max. read frequency: large read when view is opened, small read whenever updated (?). 
+    - max. write amount: latlng ~16bytes + id... + character ~2bytes = 
+    - max. read frequency: large read when view is opened, small read whenever updated (?). 10,000users * 1openperminute = 16Hz = every 62ms
     - max. read amount: all active letters, but can be reduced due to visibility on screen. maybe 1000 letters per screen ~ 40bytes * 1000 = 40kb
     - estimated size: 10,000users * 50actions = 500.000
     - estimated write frequency: 2,000activeusers * 1changeperminute = 33Hz = every 30ms
 
 -> there needs to be a way to limit active characters in an area. system should clean up in a cron task
+
+derived performance targets: 
+System must handle 1kb write every 30ms = 33kb per second
+System must handle 40kb read every 62ms = 640kb per second
+
+see also: Object.bsonsize(db.test.findOne({test:"auto"})); https://stackoverflow.com/questions/22008822/mongo-get-size-of-single-document
