@@ -8,7 +8,7 @@
 - Do regular calculations in background instead of recalculating at write? -> centralize calculations, so this could be switched later
 - User (cleaner, more modular) or phone ids (less queries)?
 
-## Model
+## Models
 - Questions
     - text
     - end_time (time)
