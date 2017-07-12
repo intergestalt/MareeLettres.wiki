@@ -1,6 +1,6 @@
 # Mongo Database Design Sketch
 
-- Questions
+* Questions
  - text
  - end_time (time)
 
