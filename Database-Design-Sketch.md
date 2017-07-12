@@ -1,9 +1,12 @@
 # Mongo Database Design Sketch
 
-## ideas
+## Ideas
 - Try to make it fast from the beginning
 - Save derived values too and update them at write 
-- 
+- Make use of the $inc operator
+- Where to store the associations? Maybe on both sides? Or maybe the User model is a good place to cluster relevant data?
+- Do regular calculations in background instead of recalculating at write? -> centralize calculations, so this could be switched later
+- User (cleaner, more modular) or phone ids (less queries)?
 
 ## Model
 - Questions
@@ -27,3 +30,11 @@
 - Users
     - level
     - position
+    - phone_id
+
+- Letters
+    - position
+    - character
+    - created_at
+    - user_id
+    - active
