@@ -83,7 +83,7 @@ https://wiki.dandascalescu.com/essays/why_meteor#BONUS_-_Scalability
 https://github.com/meteorhacks/meteor-down
 
 Hosting Meteor:
-Galaxy ?
+Galaxy ? (eu-west-1)
 
 Hosting Database:
-compose.io ?
+compose.io ? (eu-west-1)
