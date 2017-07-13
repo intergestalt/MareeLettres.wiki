@@ -69,8 +69,6 @@ Let's set update frequency to every 10s when the view is open
 
 2000activeusers * 6updatesperminute = 200 per second (!)
 
-https://wiki.dandascalescu.com/essays/why_meteor#BONUS_-_Scalability
-
 ### Votes
 
 Tinder Mode: 5s pro Entscheidung
@@ -78,3 +76,14 @@ Tinder Mode: 5s pro Entscheidung
 => More than 500 tinderers are a problem
 
 Possible optimization: only update the score of the proposal with $inc. Do not have Votes but store the votes in the user model.
+
+# Links
+
+https://wiki.dandascalescu.com/essays/why_meteor#BONUS_-_Scalability
+https://github.com/meteorhacks/meteor-down
+
+Hosting Meteor:
+Galaxy ?
+
+Hosting Database:
+compose.io ?
