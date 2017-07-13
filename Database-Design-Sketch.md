@@ -76,3 +76,5 @@ https://wiki.dandascalescu.com/essays/why_meteor#BONUS_-_Scalability
 Tinder Mode: 5s pro Entscheidung
 5000activeusers * 12perminute = 1000 per second (!)
 => More than 500 tinderers are a problem
+
+Possible optimization: only update the score of the proposal with $inc. Do not have Votes but store the votes in the user model.
