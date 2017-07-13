@@ -70,3 +70,8 @@ Let's set update frequency to every 10s when the view is open
 2000activeusers * 6updatesperminute = 200 per second (!)
 
 https://wiki.dandascalescu.com/essays/why_meteor#BONUS_-_Scalability
+
+### Votes
+
+Tinder Mode: 5s pro Entscheidung
+5000activeusers * 12perminute = 1000 per second (!)
