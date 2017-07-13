@@ -59,3 +59,12 @@
 * **System must handle 40kb read every 62ms = 640kb per second**
 
 see also: Object.bsonsize(db.test.findOne({test:"auto"})); https://stackoverflow.com/questions/22008822/mongo-get-size-of-single-document
+
+### Users
+
+Problem: Position tracking
+Let's set update frequency to every 10s when the view is open
+
+2000activeusers * 6updatesperminute = 200 per second
+
+https://wiki.dandascalescu.com/essays/why_meteor#BONUS_-_Scalability
