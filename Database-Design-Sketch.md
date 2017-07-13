@@ -11,20 +11,20 @@
 The main problem is live tracking of users position. the best solution might be to put this data seperately in redis. See estimations below.
 
 ## Models
-- Questions
+- Challenges
     - text
     - end_time (time)
 
 - Proposals
-    - question_id
-    - question_origin (phone id)
+    - challenge_id
+    - origin (phone id)
     - banned (bool)
     - score
     - [number_of_votes]
 
 - Votes
     - proposal_id
-    - question_id
+    - challenge_id
     - vote_origin (phone id)
     - value (int)
     - weight (float)
