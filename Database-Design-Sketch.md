@@ -8,6 +8,8 @@
 - Do regular calculations in background instead of recalculating at write? -> centralize calculations, so this could be switched later
 - User (cleaner, more modular) or phone ids (less queries)?
 
+The main problem is live tracking of users position. the best solution might be to put this data seperately in redis. See estimations below.
+
 ## Models
 - Questions
     - text
@@ -65,6 +67,6 @@ see also: Object.bsonsize(db.test.findOne({test:"auto"})); https://stackoverflow
 Problem: Position tracking
 Let's set update frequency to every 10s when the view is open
 
-2000activeusers * 6updatesperminute = 200 per second
+2000activeusers * 6updatesperminute = 200 per second (!)
 
 https://wiki.dandascalescu.com/essays/why_meteor#BONUS_-_Scalability
