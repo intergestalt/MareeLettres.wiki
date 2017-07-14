@@ -2,6 +2,8 @@
 
 ## Thoughts, guidelines
 - Try to make it fast from the beginning
+- Always carefully scope and limit publications! Use pagination for example. Only get really relevant stuff.
+
 - Save derived values too and update them at write 
 - Make use of the $inc operator
 - Where to store the associations? Maybe on both sides? Or maybe the User model is a good place to cluster relevant data?
