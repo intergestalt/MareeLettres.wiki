@@ -88,6 +88,7 @@ Possible optimization: only update the score of the proposal with $inc. Do not h
 
 https://wiki.dandascalescu.com/essays/why_meteor#BONUS_-_Scalability
 https://github.com/meteorhacks/meteor-down
+https://github.com/meteorhacks/cluster
 
 Hosting Meteor:
 Galaxy ? (eu-west-1)
