@@ -45,6 +45,11 @@ The main problem is live tracking of users position. the best solution might be 
     - user_id
     - active
 
+- AppContent
+    - key
+    - value_en (markdown?)
+    - value_fr (markdown?)
+
 ## Load estimation
 
 ### Letters
