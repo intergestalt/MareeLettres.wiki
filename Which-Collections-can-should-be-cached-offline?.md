@@ -1,7 +1,7 @@
 Collection|Cache requirement
 -|-
-...|...
-
-Only the settings and/or AppContent collection.
+Settings|Yes
+AppContent|Yes
+others|No
 
 https://github.com/DesignmanIO/react-native-meteor-offline
