@@ -50,6 +50,14 @@ The main problem is live tracking of users position. the best solution might be 
     - value_en (markdown?)
     - value_fr (markdown?)
 
+- SystemConfig
+    - "high load flag" ...
+
+- ServerStatus
+    - server ID
+    - last heartbeat
+    - load data...
+
 ## Load estimation
 
 ### Letters
