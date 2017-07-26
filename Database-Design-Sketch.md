@@ -45,6 +45,7 @@ The main problem is live tracking of users position. the best solution might be 
     - primary_letters (string)
     - secondary_letters (string)
     - last_seen (datetime)
+    - proposals
 
 - Letters
     - position (latlng)
