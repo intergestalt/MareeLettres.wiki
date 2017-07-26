@@ -2,9 +2,11 @@
 
 ## Thoughts, guidelines
 - Try to make it fast from the beginning
-- Always carefully scope and limit publications! Use pagination for example. Only get really relevant stuff.
-
-- Save derived values too and update them at write 
+- Make very scalable -> use stateless REST API
+- Use pagination. 
+- Only get really relevant stuff.
+- Create Update queries (for example for Proposals and letters)
+- Update derived values at write (hooks)
 - Make use of the $inc operator
 - Where to store the associations? Maybe on both sides? Or maybe the User model is a good place to cluster relevant data?
 - Do regular calculations in background instead of recalculating at write? -> centralize calculations, so this could be switched later
@@ -14,15 +16,17 @@ The main problem is live tracking of users position. the best solution might be 
 
 ## Models
 - Challenges
-    - text
+    - text (text)
     - end_time (time)
 
 - Proposals
     - challenge_id
     - origin (phone id)
     - banned (bool)
-    - score
+    - total score (number)
     - [number_of_votes]
+    - trending score (number)
+    - created_at (date)
 
 - Votes
     - proposal_id
@@ -37,6 +41,7 @@ The main problem is live tracking of users position. the best solution might be 
     - phone_id
     - primary_letters (string)
     - secondary_letters (string)
+    - last_seen (datetime)
 
 - Letters
     - position (latlng)
@@ -95,11 +100,12 @@ Possible optimization: only update the score of the proposal with $inc. Do not h
 # Links
 
 https://wiki.dandascalescu.com/essays/why_meteor#BONUS_-_Scalability
-https://github.com/meteorhacks/meteor-down
-https://github.com/meteorhacks/cluster
 
-Hosting Meteor:
-Galaxy ? (eu-west-1)
+### Hosting Meteor:
+Heroku (eu-west-1)
+
+Low Traffic: 1 App
+Hight Traffic: 3 Apps: API, admin (& live tables), website
 
 Hosting Database:
-compose.io ? (eu-west-1)
+mlab (eu-west-1)
