@@ -18,6 +18,7 @@ The main problem is live tracking of users position. the best solution might be 
 - Challenges
     - text (text)
     - end_time (time)
+    - winningProposal
 
 - Proposals
     - challenge_id
@@ -27,6 +28,8 @@ The main problem is live tracking of users position. the best solution might be 
     - [number_of_votes]
     - trending score (number)
     - created_at (date)
+    - status (in review)
+    - [number of authors]
 
 - Votes
     - proposal_id
