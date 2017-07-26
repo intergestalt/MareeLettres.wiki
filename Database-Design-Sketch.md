@@ -42,8 +42,8 @@ The main problem is live tracking of users position. the best solution might be 
     - level
     - position (latlng)
     - phone_id
-    - primary_letters (string)
-    - secondary_letters (string)
+    - primary_letter (string) + datetime
+    - secondary_letters (string) + dateime
     - last_seen (datetime)
     - proposals
 
