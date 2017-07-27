@@ -56,7 +56,7 @@ The main problem is live tracking of users position. the best solution might be 
 
 - LettersInactive
 
-- AppContent
+- Content
     - key
     - value_en (markdown?)
     - value_fr (markdown?)
