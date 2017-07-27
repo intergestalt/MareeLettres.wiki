@@ -54,6 +54,8 @@ The main problem is live tracking of users position. the best solution might be 
     - user_id
     - active
 
+- LettersInactive
+
 - AppContent
     - key
     - value_en (markdown?)
