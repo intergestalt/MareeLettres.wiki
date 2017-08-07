@@ -16,8 +16,9 @@ The main problem is live tracking of users position. the best solution might be 
 
 ## Models
 - Challenges
-    - text (text)
-    - end_time (time)
+    - title (text)
+    - start_time (Date)
+    - end_time (Date)
     - winningProposal
 
 - Proposals
