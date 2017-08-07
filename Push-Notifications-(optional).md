@@ -9,3 +9,6 @@
 ### Links
 
 https://onesignal.com/
+https://github.com/geektimecoil/react-native-onesignal#handling-notifications
+
+https://github.com/zo0r/react-native-push-notification
