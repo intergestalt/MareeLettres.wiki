@@ -36,7 +36,7 @@ The main problem is live tracking of users position. the best solution might be 
     - origin
     - proposal_id
 
-- [OldReports]
+- [ReportsInactive]
 
 - Votes
     - proposal_id
