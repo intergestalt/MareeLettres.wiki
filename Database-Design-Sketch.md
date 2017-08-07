@@ -8,7 +8,6 @@
 - Create Update queries (for example for Proposals and letters)
 - Update derived values at write (hooks)
 - Make use of the $inc operator
-- Where to store the associations? Maybe on both sides? Or maybe the User model is a good place to cluster relevant data?
 - Do regular calculations in background instead of recalculating at write? -> centralize calculations, so this could be switched later
 - User (cleaner, more modular) or phone ids (less queries)?
 
@@ -29,13 +28,20 @@ The main problem is live tracking of users position. the best solution might be 
     - [number_of_votes]
     - trending score (number)
     - created_at (date)
-    - status (in review)
+    - status (in review / live / )
     - [number of authors]
+
+- Reports
+    - created_at
+    - origin
+    - proposal_id
+
+- [OldReports]
 
 - Votes
     - proposal_id
-    - challenge_id
-    - vote_origin (phone id)
+    - challenge_id 
+    - vote_origin (phone id) [Index]
     - value (int)
     - weight (float)
 
