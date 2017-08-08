@@ -38,7 +38,8 @@ The main problem is live tracking of users position. the best solution might be 
 
 - [ReportsInactive]
 
-- Votes
+- Votes -> may go as UserVotes into User Object
+    - _id: combine proposal_id and origin_id, use upsert
     - proposal_id
     - challenge_id 
     - vote_origin (phone id) [Index]
