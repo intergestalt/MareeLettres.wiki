@@ -52,22 +52,23 @@ The main problem is live tracking of users position. the best solution might be 
     - phone_id
     - primary_letter (string) + datetime
     - secondary_letters (string) + dateime
-    - last_seen (datetime)
-    - proposals
+    - last_seen (datetime) [can throttle write, but would require consistent dyno assignment ]
+    - proposals (array of proposal_ids)
+    - [Votes]
 
 - Letters
-    - position (latlng)
+    - coords ({lat, lng})
     - character
     - created_at
-    - user_id
-    - active
+    - origin_id
+    - active ?
 
 - LettersInactive
 
 - Content
-    - key
-    - value_en (markdown?)
-    - value_fr (markdown?)
+    - _id = key
+    - en (markdown)
+    - fr (markdown)
 
 - SystemConfig
     - "high load flag" ...
