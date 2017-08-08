@@ -4,9 +4,10 @@ Depends on
     - User
     - challenge
 
-get proposals that do not have many votes 
-get proposals that are close to each other
-get proposals that are not voted yet by user
+Criteria
+    - get proposals that do not have many votes 
+    - get proposals that are close to each other
+    - get proposals that are not voted yet by user
 
 Trennschärfe erhöhen!
 
