@@ -31,6 +31,8 @@ The main problem is live tracking of users position. the best solution might be 
     - status (in review / live / )
     - [number of authors]
 
+- [TinderProposals: candidates for tinder mode, updated by long running background process]
+
 - Reports
     - created_at
     - origin
