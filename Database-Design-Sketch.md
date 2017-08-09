@@ -25,6 +25,8 @@ The main problem is live tracking of users position. the best solution might be 
     - origin (phone id)
     - banned (bool)
     - score (number)
+    - good_votes_amount
+    - bad_votes_amount
     - votes_amount
     - score_trending (number)
     - created_at (date)
@@ -76,6 +78,8 @@ The main problem is live tracking of users position. the best solution might be 
     - "high load flag" ...
     - reload button delay time -> feeds fastly purge cycle too
     - auto-accept new proposals
+    - letter decay time
+    - letter regeneration time
 
 - ServerStatus
     - server ID
