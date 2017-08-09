@@ -24,9 +24,9 @@ The main problem is live tracking of users position. the best solution might be 
     - challenge_id
     - origin (phone id)
     - banned (bool)
-    - total score (number)
-    - [number_of_votes]
-    - trending score (number)
+    - score (number)
+    - votes_amount
+    - score_trending (number)
     - created_at (date)
     - status (in review / live / )
     - [number of authors]
