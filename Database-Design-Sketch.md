@@ -51,14 +51,14 @@ The main problem is live tracking of users position. the best solution might be 
     - weight (float)
 
 - Users
-    - level
     - position (latlng)
-    - phone_id
+    - origin_id
     - primary_letter (string) + datetime
     - secondary_letters (string) + dateime
     - last_seen (datetime) [can throttle write, but would require consistent dyno assignment ]
     - proposals (array of proposal_ids)
     - [Votes]
+    - banned
 
 - Letters
     - coords ({lat, lng})
