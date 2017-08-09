@@ -80,6 +80,7 @@ The main problem is live tracking of users position. the best solution might be 
     - auto-accept new proposals
     - letter decay time
     - letter regeneration time
+    - drop zone radius?
 
 - ServerStatus
     - server ID
