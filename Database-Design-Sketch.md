@@ -25,8 +25,8 @@ The main problem is live tracking of users position. the best solution might be 
     - origin (phone id)
     - banned (bool)
     - score (number)
-    - good_votes_amount
-    - bad_votes_amount
+    - yes_votes_amount
+    - no_votes_amount
     - votes_amount
     - score_trending (number)
     - created_at (date)
@@ -50,14 +50,17 @@ The main problem is live tracking of users position. the best solution might be 
     - value (int)
     - weight (float)
 
-- Users
-    - position (latlng)
+- Players
+    - [position (latlng)]
     - origin_id
-    - primary_letter (string) + datetime
-    - secondary_letters (string) + dateime
+    - owned_letters
+        - acquired_at
+        - letter
+        - is_primary
+        - ...
     - last_seen (datetime) [can throttle write, but would require consistent dyno assignment ]
-    - proposals (array of proposal_ids)
-    - [Votes]
+    - [proposals (array of proposal_ids)]
+    - Votes
     - banned
 
 - Letters
