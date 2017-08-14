@@ -50,20 +50,21 @@ The main problem is live tracking of users position. the best solution might be 
     - value (int)
     - weight (float)
 
-- Players
-    - origin_id _String_
-    - owned_letters _Array_ # Array of Owned Letters
-        - letter _String_ # One uppercase character
-        - isPrimary _Boolean_
-        - acquired_at _Date_
-        - used_count _Number_
-        - acquired_count _Number_
-    - votes _Array_
-        - proposal_id _String_
-        - vote _Boolean_
-    - created_at _Date_
-    - last_seen _Date_
-    - banned _Boolean_
+- **Players**
+    - **origin_id** _String_
+    - **owned_letters** _Array_ # Array of Owned Letters
+        - **letter** _String_ # One uppercase character
+        - **isPrimary** _Boolean_
+        - **acquired_at** _Date_
+        - **used_count** _Number_
+        - **acquired_count** _Number_
+    - **votes** _Array_
+        - **proposal_id** _String_
+        - **vote** _Boolean_
+    - **created_at** _Date_
+    - **last_seen** _Date_
+    - **banned** _Boolean_
+
 
 - Players
     - [position (latlng)]
