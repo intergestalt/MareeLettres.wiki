@@ -51,6 +51,21 @@ The main problem is live tracking of users position. the best solution might be 
     - weight (float)
 
 - Players
+    - origin_id [String]
+    - owned_letters [Array] # Array of Owned Letters
+        - letter
+        - isPrimary
+        - acquired_at
+        - used_count
+        - acquired_count
+    - votes [Array]
+        - proposal_id
+        - vote
+    - created_at [Date]
+    - last_seen [Date]
+    - banned [Boolean]
+
+- Players
     - [position (latlng)]
     - origin_id
     - owned_letters
