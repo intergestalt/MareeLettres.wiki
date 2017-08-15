@@ -87,6 +87,12 @@ The main problem is live tracking of users position. the best solution might be 
 
 - LettersInactive
 
+- LetterTransfer
+    - _id (like a transaction id, used in URL: http://lettres.paris/x/123456)
+    - sender_origin_id
+    - receiver_origin_id
+    - [letter object ?]
+
 - Content
     - _id = key
     - en (markdown)
