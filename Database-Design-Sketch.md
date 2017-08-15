@@ -50,20 +50,19 @@ The main problem is live tracking of users position. the best solution might be 
     - value (int)
     - weight (float)
 
-- **Players**
-    - **origin_id** _String_
-    - **owned_letters** _Array_ # Array of Owned Letters
-        - **letter** _String_ # One uppercase character
-        - **isPrimary** _Boolean_
-        - **acquired_at** _Date_
-        - **used_count** _Number_
-        - **acquired_count** _Number_
-    - **votes** _Array_
-        - **proposal_id** _String_
-        - **vote** _Boolean_
-    - **created_at** _Date_
-    - **last_seen** _Date_
-    - **banned** _Boolean_
+ - Players
+     - origin_id _String_
+     - owned_letters _Array_ # Array of Owned Letters
+         - letter _String_ # One uppercase character
+         - primary _Boolean_ # Is it the primary letter?
+         - acquired_at _Date_ # When it was acquired - either by sharing or by choosing the primary letter
+         - last_used_at _Date_ # When it was last used (needed for regeneration)
+     - votes _Array_
+         - proposal_id _String_
+         - value _Boolean_ # true = yes vote, false = no vote
+     - created_at _Date_
+     - last_seen _Date_ # Update when player object gets modified
+     - banned _Boolean_ # A banned player is banned from the MAP game
 
 
 - Players
