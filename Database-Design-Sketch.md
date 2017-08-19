@@ -50,33 +50,20 @@ The main problem is live tracking of users position. the best solution might be 
     - value (int)
     - weight (float)
 
- - Players
-     - origin_id _String_
-     - owned_letters _Array_ # Array of Owned Letters
-         - letter _String_ # One uppercase character
-         - primary _Boolean_ # Is it the primary letter?
-         - acquired_at _Date_ # When it was acquired - either by sharing or by choosing the primary letter
-         - last_used_at _Date_ # When it was last used (needed for regeneration)
-     - votes _Array_
-         - proposal_id _String_
-         - value _Boolean_ # true = yes vote, false = no vote
-     - created_at _Date_
-     - last_seen _Date_ # Update when player object gets modified
-     - banned _Boolean_ # A banned player is banned from the MAP game
-
-
 - Players
-    - [position (latlng)]
-    - origin_id
-    - owned_letters
-        - acquired_at
-        - letter
-        - is_primary
-        - ...
-    - last_seen (datetime) [can throttle write, but would require consistent dyno assignment ]
-    - [proposals (array of proposal_ids)]
-    - Votes
-    - banned
+    - origin_id _String_
+    - primary_letter Object # Primary Letter
+        - letter _String_ # One uppercase character
+        - acquired_at _Date_ # When it was acquired - either by sharing or by choosing the primary letter
+        - last_used_at _Date_ # When it was last used (needed for regeneration)
+    - secondary_letters _Array_ # Secondary Letters
+        - letter _String_ # One uppercase character
+        - acquired_at _Date_ # When it was acquired - either by sharing or by choosing the primary letter
+        - last_used_at _Date_ # When it was last used (needed for regeneration)
+    - votes _Object_ # Object of type: { proposal_id1: value1, proposal_id2: value2, ... } e.g. { 1234: true, 1235: false }
+    - last_seen _Date_ # Update when player object gets modified
+    - banned _Boolean_ # A banned player is banned from the MAP game
+
 
 - Letters
     - coords ({lat, lng})
@@ -88,7 +75,7 @@ The main problem is live tracking of users position. the best solution might be 
 - LettersInactive
 
 - LetterTransfer
-    - _id (like a transaction id, used in URL: http://lettres.paris/x/123456)
+    - transaction_id (like a transaction id, used in URL: http://lettres.paris/x/123456)
     - sender_origin_id
     - receiver_origin_id
     - [letter object ?]
