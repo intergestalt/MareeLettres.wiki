@@ -53,11 +53,11 @@ The main problem is live tracking of users position. the best solution might be 
 - Players
     - origin_id _String_
     - primary_letter Object # Primary Letter
-        - letter _String_ # One uppercase character
+        - character _String_ # One uppercase character
         - acquired_at _Date_ # When it was acquired - either by sharing or by choosing the primary letter
         - last_used_at _Date_ # When it was last used (needed for regeneration)
     - secondary_letters _Array_ # Secondary Letters
-        - letter _String_ # One uppercase character
+        - character _String_ # One uppercase character
         - acquired_at _Date_ # When it was acquired - either by sharing or by choosing the primary letter
         - last_used_at _Date_ # When it was last used (needed for regeneration)
     - votes _Object_ # Object of type: { proposal_id1: value1, proposal_id2: value2, ... } e.g. { 1234: true, 1235: false }
