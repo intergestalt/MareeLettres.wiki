@@ -91,7 +91,8 @@ The main problem is live tracking of users position. the best solution might be 
     - auto-accept new proposals
     - letter decay time
     - letter regeneration time
-    - drop zone radius?
+    - drop zone radius
+    - update player positions (- api/letters: send player coordinates when updating map & disable fastly)
 
 - ServerStatus
     - server ID
