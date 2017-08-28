@@ -72,6 +72,8 @@ The main problem is live tracking of users position. the best solution might be 
     - origin_id
     - active ?
 
+- LettersRecent (within the map update interval time)
+
 - LettersInactive
 
 - LetterTransfer
